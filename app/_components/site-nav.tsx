@@ -6,8 +6,8 @@ export const NAV_LINKS = [
   { label: "Home", href: "/" },
   { label: "Possibilities", href: "/possibilities" },
   { label: "Industries", href: "/industries" },
-  { label: "The Seer", href: "/#the-seer" },
-  { label: "About", href: "/#about" },
+  { label: "The Seer", href: "/the-seer" },
+  { label: "About", href: "/about" },
 ] as const;
 
 export type NavPage = (typeof NAV_LINKS)[number]["label"];
@@ -45,12 +45,12 @@ export function SiteNav({ current }: { current?: NavPage }) {
         >
           Explore Possibilities
         </Link>
-        <a
+        <Link
           href={WAITLIST_HREF}
           className="rounded-full bg-brand px-6 py-2.5 text-[13px] leading-[19.5px] font-bold text-white shadow-[0_0_10px_#ff65004d] transition hover:bg-brand-hover"
         >
           JOIN THE WAITLIST
-        </a>
+        </Link>
       </div>
     </header>
   );

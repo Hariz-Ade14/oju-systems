@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { ButtonLink, Container, Eyebrow, WAITLIST_HREF } from "./ui";
+import { ButtonLink, Container, Eyebrow } from "./ui";
 
 export function TheSeer() {
   return (
@@ -45,7 +45,7 @@ export function TheSeer() {
         <p className="pt-12 pb-8 font-mono text-[11px] leading-[16.5px] tracking-[0.1em] text-white/30 uppercase italic">
           In development. Not yet commercially available.
         </p>
-        <ButtonLink href={WAITLIST_HREF} variant="outline-brand" className="px-12 font-display">
+        <ButtonLink href="/the-seer" variant="outline-brand" className="px-12 font-display">
           Discover the Seer
         </ButtonLink>
       </Container>
