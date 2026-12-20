@@ -1,16 +1,8 @@
 import Image from "next/image";
 import Link from "next/link";
+import { MobileMenu } from "./mobile-menu";
+import { NAV_LINKS, type NavPage } from "./nav-links";
 import { WAITLIST_HREF } from "./ui";
-
-export const NAV_LINKS = [
-  { label: "Home", href: "/" },
-  { label: "Possibilities", href: "/possibilities" },
-  { label: "Industries", href: "/industries" },
-  { label: "The Seer", href: "/the-seer" },
-  { label: "About", href: "/about" },
-] as const;
-
-export type NavPage = (typeof NAV_LINKS)[number]["label"];
 
 export function SiteNav({ current }: { current?: NavPage }) {
   return (
@@ -38,7 +30,7 @@ export function SiteNav({ current }: { current?: NavPage }) {
         </ul>
       </nav>
 
-      <div className="flex items-center gap-6">
+      <div className="flex items-center gap-3 sm:gap-6">
         <Link
           href="/possibilities"
           className="hidden text-[13px] leading-[19.5px] font-semibold text-ink transition-colors hover:text-brand sm:block"
@@ -51,6 +43,7 @@ export function SiteNav({ current }: { current?: NavPage }) {
         >
           JOIN THE WAITLIST
         </Link>
+        <MobileMenu current={current} />
       </div>
     </header>
   );

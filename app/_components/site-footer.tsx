@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { NAV_LINKS } from "./site-nav";
+import { NAV_LINKS } from "./nav-links";
 import { SmartLink } from "./ui";
 
 // TODO: replace with the real social profile URLs.
